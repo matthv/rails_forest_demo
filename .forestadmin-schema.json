@@ -1,12 +1,11 @@
 {
   "meta": {
     "liana": "agent-ruby",
-    "liana_version": "1.0.0-beta.95",
+    "liana_version": "1.8.1",
     "stack": {
       "engine": "ruby",
-      "engine_version": "3.2.2"
-    },
-    "schemaFileHash": "c1b2db0f536722f3e6289c0d013e206f96711ca2"
+      "engine_version": "3.3.6"
+    }
   },
   "collections": [
     {
